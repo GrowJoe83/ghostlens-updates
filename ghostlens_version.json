@@ -1,5 +1,6 @@
 {
-  "latest": "1.0",
-  "url": "https://example.com/placeholder",
-  "notes": "Initial release."
+  "version": "2.0.0",
+  "download_url": "https://github.com/GrowJoe83/ghostlens-updates/releases/latest/download/GhostLens_Setup.exe",
+  "mandatory": false,
+  "changelog": "Verbesserte OCR-Stabilität, GhostLens 2.0 Installer, Auto-Update."
 }
